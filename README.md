@@ -2,9 +2,9 @@
 
 
 
-\*\*Author:\*\* Brandon J.  
+\*\*Author:\*\* Brandon J.
 
-\*\*Email:\*\* \[jmbrandon15@gmail.com]  
+\*\*Email:\*\* \[jmbrandon15@gmail.com]
 
 \*\*Date:\*\* Marzo 2026
 
@@ -56,7 +56,7 @@ Este repositorio se centra en la explicación de un modelo mini ERP, con la info
 
 
 
-Se requiere Power Design para abrir los archivso.
+Se requiere Power Design para abrir los archivos.
 
-En caso de no contar con ellos. Se sugiere abrir el Reporte de los Modelos Conceptual, Logico, Fisico y Caso de Uso, para ver los respectivas relaciones.
+En caso de no contar con el programa. Se sugiere abrir el Reporte de los Modelos Conceptual, Logico, Fisico y Caso de Uso, para ver los respectivas relaciones.
 
