@@ -1,6 +1,6 @@
 /*==============================================================*/
 /* DBMS name:      MySQL 5.0                                    */
-/* Created on:     25/3/2026 19:40:48                           */
+/* Created on:     27/3/2026 15:27:19                           */
 /*==============================================================*/
 
 
@@ -48,7 +48,7 @@ create table PERSONA
 /*==============================================================*/
 create table PROVINCIA
 (
-   IDPROVINCIA          int not null,
+   IDPROVINCIA          int not null auto_increment,
    NOMBRE_PROVINCIA     varchar(50) not null,
    CAPITAL_PROVINCIA    varchar(50) not null,
    DESCRIPCION_PROVINCIA varchar(50) not null,
@@ -56,6 +56,7 @@ create table PROVINCIA
    SUPERFICIE_PROVINCIA varchar(50) not null,
    LATITUD_PROVINCIA    varchar(50) not null,
    LONGITUD_PROVINCIA   varchar(50) not null,
+   ID_REGION            varchar(10),
    primary key (IDPROVINCIA)
 );
 
