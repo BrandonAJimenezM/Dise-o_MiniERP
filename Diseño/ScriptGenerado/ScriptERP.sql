@@ -1,6 +1,6 @@
 /*==============================================================*/
 /* DBMS name:      MySQL 5.0                                    */
-/* Created on:     27/3/2026 15:27:19                           */
+/* Created on:     28/3/2026 1:03:02                            */
 /*==============================================================*/
 
 
@@ -51,7 +51,7 @@ create table PROVINCIA
    IDPROVINCIA          int not null auto_increment,
    NOMBRE_PROVINCIA     varchar(50) not null,
    CAPITAL_PROVINCIA    varchar(50) not null,
-   DESCRIPCION_PROVINCIA varchar(50) not null,
+   DESCRIPCION_PROVINCIA varchar(900) not null,
    POBLACION_PROVINCIA  varchar(50) not null,
    SUPERFICIE_PROVINCIA varchar(50) not null,
    LATITUD_PROVINCIA    varchar(50) not null,
